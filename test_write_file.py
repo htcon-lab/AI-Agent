@@ -11,5 +11,6 @@ def test() -> None:
     result = write_file("calculator", "/tmp/temp.txt", "this should not be allowed")
     print(result)
 
+
 if __name__ == "__main__":
     test()
